@@ -7,3 +7,6 @@ Added game description.
 
 ## Update 2
 Added gameplay information.
+
+## Update 3
+Added control instructions.
