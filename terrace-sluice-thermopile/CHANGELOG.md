@@ -19,3 +19,6 @@ Updated project details.
 
 ## Update 6
 Added developer notes.
+
+## Update 7
+Improved documentation.
