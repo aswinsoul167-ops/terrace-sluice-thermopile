@@ -4,3 +4,6 @@ Version 1.0 started.
 
 ## Update 1
 Added game description.
+
+## Update 2
+Added gameplay information.
