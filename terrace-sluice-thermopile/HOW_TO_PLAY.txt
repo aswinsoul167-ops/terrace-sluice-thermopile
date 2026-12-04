@@ -1,0 +1,17 @@
+TERRACE SLUICE THERMOPILE - How to play
+Open index.html in any modern browser (Chrome, Edge, Firefox). No install needed.
+
+GOAL: Power every door (red gates) in both levels before time runs out, without getting washed away.
+
+CONTROLS
+  Move ............ WASD or Arrow keys
+  Harvest heat .... Hold SPACE (or hold mouse button) while standing near a glowing ember
+  Activate coil ... Press E while standing next to a copper thermopile coil (T1, T2...)
+  Restart ......... R (instant)    Start/Continue: ENTER or click
+
+HOW IT WORKS
+  1. Embers cool down over time - harvest their heat into your charge bar (max 100).
+  2. Each coil activation costs 25 charge and gives its linked door 50% power (dashed line shows the link). Two activations open a door.
+  3. EVERY 3RD ACTIVATION reverses all conveyor belts (arrow colour changes yellow/orange) - plan your route!
+  4. Red flashing circles warn of monsoon runoff; blue pools drain your health. Move away fast!
+  5. Open all doors to clear the level. Level 2 has faster belts, more doors and frequent floods.
