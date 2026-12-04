@@ -13,3 +13,9 @@ Added control instructions.
 
 ## Update 4
 Added future improvements list.
+
+## Update 5
+Updated project details.
+
+## Update 6
+Added developer notes.
