@@ -10,3 +10,6 @@ Added gameplay information.
 
 ## Update 3
 Added control instructions.
+
+## Update 4
+Added future improvements list.
